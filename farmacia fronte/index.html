@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Api do Produto</h1>
+        <button id="getDataBtn">Consumir methodo (get)</button>
+        <input type="number" id="cdProduto" placeholder="Digite o código do Produto, ou consulte todos no botão acima">
+        <div class="input-group">
+            <label for="idProdutoDisplay">Código do Produto</label>
+            <input type="text" id="idProdutoDisplay" readonly>
+        </div>
+        <div class="input-group">
+            <label for="nmProdutoDisplay">Nome do Produto</label>
+            <input type="text" id="nmProdutoDisplay" readonly>
+        </div>
+        <textarea id="result"></textarea>
+<hr>
+        <input type="text" id="nmProduto" placeholder="Digite o nome do Produto">
+        <input type="number" id="vlProduto" placeholder="Digite o valor do Produto">
+        <input type="text" id="dsBula" placeholder="Digite a descrição da bula">
+        <button id="sendDataBtn">Enviar Dados methodo (POST)</button>
+    </div>
+</body>
+
+</html>
+<script src="../js/app.js"></script>
